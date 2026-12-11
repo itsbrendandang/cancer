@@ -32,12 +32,5 @@ CC BY 4.0; cite the release.
 
 ## 3. Historical archive (private, local only)
 
-132 slide decks, posters and spreadsheets from 2013 to 2025 (about 610 MB),
-symlinked at `data/private/archive`. `scripts/extract_private_text.py` extracted
-text from 129 of them. Skipped: one corrupt pptx, one legacy `.ppt` (needs
-LibreOffice), one mp4. Many files are near-duplicates (`(1)`, `Copy of …`).
-
-Topics: program updates, cohort reviews (pediatric, rare, prostate, melanoma,
-angiosarcoma, neuroblastoma, lymphoma, lung), media learning system, CryoQ and
-hybrid derivation pipeline, liquid nitrogen storage, metabolic media design,
-retreat and AACR posters.
+Internal documents are kept in `data/private/` and are never committed.
+`scripts/extract_private_text.py` turns them into searchable text locally.
