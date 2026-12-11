@@ -6,8 +6,15 @@
 - [x] Media composition: 24 media, 186 recipe lines, open tables ([docs/MEDIA.md](docs/MEDIA.md))
 - [x] Drug screening model v1: GDSC2, 969 lines x 295 drugs, cancer type + driver mutations
       ([docs/SCREENING.md](docs/SCREENING.md))
+- [x] Metastasis model v1: MetMap 500, organ-specific potential for 486 lines ([docs/METASTASIS.md](docs/METASTASIS.md))
 
 ## Next: more screening data
+
+- [ ] DepMap 26Q3 files to fetch (names from the release README): `Model.csv`, `OmicsSomaticMutationsMatrixDamaging.csv`,
+      `OmicsSomaticMutationsMatrixHotspot.csv`, `OmicsExpressionTPMLogp1HumanProteinCodingGenes.csv`, `CRISPRGeneEffect.csv`,
+      `PortalCompounds.csv`. `Model.csv` also records onboarding media, growth pattern and plate coating for every
+      DepMap model, which extends the media analysis beyond the catalog.
+- [ ] Store raw data in Google Drive and sync with Drive for desktop or rclone; point scripts at it with a `DATA_DIR` setting.
 
 - [ ] **DepMap**: `Model.csv`, `OmicsSomaticMutations.csv`, expression, `CRISPRGeneEffect.csv`.
       Mutations personalize predictions for the 675 catalog models with DepMap IDs;

@@ -12,6 +12,7 @@ See [THESIS.md](THESIS.md) for why, and [ROADMAP.md](ROADMAP.md) for what's next
 |---|---|---|
 | **Progress model** | How far each of 765 verified patient-derived models got: verified → expanded → characterized → DepMap → publicly available | [docs/PROGRESS.md](docs/PROGRESS.md) |
 | **Media composition** | What each of 24 culture media contains, at what concentration, and how models grown in it fared | [docs/MEDIA.md](docs/MEDIA.md), [open_data/](open_data/) |
+| **Metastasis model** | Which organs (brain, lung, liver, bone, kidney) each cancer type tends to colonise, from 486 lines in MetMap 500 | [docs/METASTASIS.md](docs/METASTASIS.md) |
 | **Drug screening model** | Predicted sensitivity of each model to 295 drugs, trained on 969 screened cell lines | [docs/SCREENING.md](docs/SCREENING.md) |
 
 Headline numbers:
@@ -36,6 +37,7 @@ scripts/
   progress_model.py         -> docs/PROGRESS.md
   media_composition.py      -> docs/MEDIA.md, open_data/
   screening_model.py        -> docs/SCREENING.md
+  metastasis_model.py       -> docs/METASTASIS.md (needs data/public/metmap/)
 data/               git-ignored: raw downloads, private notes, per-model outputs
 ```
 
@@ -52,6 +54,7 @@ python scripts/fetch_screening_data.py
 python scripts/progress_model.py
 python scripts/media_composition.py
 python scripts/screening_model.py
+python scripts/metastasis_model.py   # after placing the MetMap table
 ```
 
 ## Not medical advice

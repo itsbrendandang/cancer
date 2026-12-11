@@ -23,3 +23,5 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 .DS_Store
+data/public/metmap/*
+!data/public/metmap/README.md
