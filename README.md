@@ -1,4 +1,4 @@
-# Cancer Models
+# Cancer
 
 Working repo for a company built on patient-derived cancer models: about 12 years
 of model-derivation history, a public catalog of 765 verified models with their
