@@ -1,0 +1,23 @@
+# Private archive material: never commit
+data/private/*
+!data/private/README.md
+
+# Downloaded source data: fetch with scripts/
+data/public/catalog/*
+!data/public/catalog/README.md
+data/public/depmap/*
+!data/public/depmap/README.md
+
+# Generated per-model tables
+data/derived/*
+!data/derived/README.md
+
+# Local config
+.env
+
+# Python / tooling
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
