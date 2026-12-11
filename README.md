@@ -1,65 +1,67 @@
-# Cancer
+# AI Cancer Model Screenings
 
-Working repo for a company built on patient-derived cancer models: about 12 years
-of model-derivation history, a public catalog of 765 verified models with their
-media and SOPs, and the DepMap portal's functional genomics.
+Open tools and data for understanding how patient-derived cancer models are made,
+what they're grown in, and which drugs they respond to, so patients and families
+researching a rare cancer can get the same insight that drug companies get first.
 
-Status: data organized, progress model built, product direction open.
-See [docs/PROGRESS.md](docs/PROGRESS.md) and [docs/VISION.md](docs/VISION.md).
+See [THESIS.md](THESIS.md) for why, and [ROADMAP.md](ROADMAP.md) for what's next.
+
+## What's here
+
+| | What it answers | Report |
+|---|---|---|
+| **Progress model** | How far each of 765 verified patient-derived models got: verified → expanded → characterized → DepMap → publicly available | [docs/PROGRESS.md](docs/PROGRESS.md) |
+| **Media composition** | What each of 24 culture media contains, at what concentration, and how models grown in it fared | [docs/MEDIA.md](docs/MEDIA.md), [open_data/](open_data/) |
+| **Drug screening model** | Predicted sensitivity of each model to 295 drugs, trained on 969 screened cell lines | [docs/SCREENING.md](docs/SCREENING.md) |
+
+Headline numbers:
+- 765 verified models, 344 from rare cancers and 156 pediatric. 462 (60%) are not yet
+  available from a public repository.
+- 83% of models that reach an expansion attempt succeed, ranging from 96% (GI) to 6%
+  (neuroendocrine).
+- The drug model ranks unseen cell lines with median Spearman 0.43 across 295 drugs, and
+  recovers known biomarkers (BRAF for MEK/BRAF inhibitors, PTEN/PIK3CA for AKT, TP53 for MDM2).
 
 ## Layout
 
 ```
-data/
-  private/          git-ignored. Historical slides/posters (2013–2025) + extracted text
-  public/catalog/   git-ignored. Verified model catalog, media recipes, SOP PDFs
-  public/depmap/    git-ignored. DepMap release files (manual download)
-  derived/          git-ignored. Per-model tables (e.g. model_progress.csv)
-docs/
-  PROGRESS.md       progress model report (generated)
-  progress/         charts (generated)
-  DATA_SOURCES.md   what each source holds and how to get it
-  VISION.md         candidate directions and open questions
+open_data/          committed open tables (media composition, presence matrix)
+config/             mappings (catalog diagnosis -> screening cancer type)
+docs/               generated reports + charts
 scripts/
-  fetch_catalog.py        download catalog, media index, SOPs (needs .env)
-  extract_private_text.py slides/posters -> markdown + manifest
-  fetch_depmap.py         DepMap downloads (prints manual steps if blocked)
-  progress_model.py       builds the progress model + report
-notebooks/  app/
+  fetch_catalog.py          verified model catalog, media recipes, SOPs (needs .env)
+  fetch_screening_data.py   GDSC2 drug response + Cell Model Passports
+  fetch_depmap.py           DepMap (manual download; portal blocks scripts)
+  extract_private_text.py   local-only document indexing
+  progress_model.py         -> docs/PROGRESS.md
+  media_composition.py      -> docs/MEDIA.md, open_data/
+  screening_model.py        -> docs/SCREENING.md
+data/               git-ignored: raw downloads, private notes, per-model outputs
 ```
 
-## Setup
+## Run it
 
 ```bash
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-brew install poppler                      # pdftotext, for PDF extraction
-cp .env.example .env                      # fill in catalog source URLs
-
-ln -s "/path/to/slides archive" data/private/archive
+brew install poppler
+cp .env.example .env               # fill in catalog source URLs
 
 python scripts/fetch_catalog.py
-python scripts/extract_private_text.py
-python scripts/fetch_depmap.py
-python scripts/progress_model.py          # -> docs/PROGRESS.md
+python scripts/fetch_screening_data.py
+python scripts/progress_model.py
+python scripts/media_composition.py
+python scripts/screening_model.py
 ```
 
-## Progress model
+## Not medical advice
 
-Every model sits on one pipeline:
+This is a research tool. Predictions come from cell lines, not patients. Treatment
+decisions belong with an oncologist; the goal is to help people bring better
+questions and evidence to that conversation.
 
-```
-Verified -> Nursery -> Expanded -> Characterized -> In DepMap -> Distributed
-```
+## Data and licenses
 
-with an outcome of Active, On Hold or Terminated. Current snapshot: 765 verified,
-520 expanded (83% expansion success), 209 in DepMap, 304 distributed. The report
-breaks this down by year, culture system, media, organ system, rare/common,
-pediatric, tissue source and sample source.
-
-## Data handling
-
-Only code, docs and aggregate results are committed. Raw downloads, the historical
-archive and per-model tables stay local. Check any use of the historical archive
-against your confidentiality and IP agreements before sharing it. DepMap data is
-CC BY 4.0.
+Code: MIT. GDSC and Cell Model Passports (Wellcome Sanger Institute) and DepMap are
+used under their published terms; cite them when you use the outputs. Only aggregate
+results and public-source tables are committed.

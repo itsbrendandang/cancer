@@ -1,0 +1,187 @@
+medium,sop,reagent,type,final_concentration,manufacturer,catalog_no,reagent_raw,medium_full_name,Version,Date
+WASH,CELL300,ADMEM/F12,Basal Medium,94.5%,Life Technologies,12634028,ADMEM/F12,,1,9/14/2020
+WASH,CELL300,FBS,Serum,2.5%,Sigma Aldrich,F2422,FBS,,1,9/14/2020
+WASH,CELL300,HEPES Buffer,Supplement,1%,Sigma Aldrich,HO887,HEPES Buffer (1M),,1,9/14/2020
+WASH,CELL300,Penicillin/Streptomycin,Antibiotic,1%,Life Technologies,10378016,Pen/Strep (100 x),,1,9/14/2020
+WASH,CELL300,Glutamax,Supplement,1%,Life Technologies,35050-079,Glutamax,,1,9/14/2020
+WASH,CELL300,Amphotericin B (Fungizone),Antibiotic,500 ng/mL,Invitrogen,15290018,Fungizone,,1,9/14/2020
+WASH,CELL300,Gentamicin,Antibiotic,20 µg/mL,Life Technologies,15750-060,Gentamicin,,1,9/14/2020
+AR5,CELL301,RPMI with L-Glutamine,Basal Medium,93%,VWR International,45000-398,RPMI with L-Glutamine,ACL4 Media with 5% FBS,2,11/12/2023
+AR5,CELL301,FBS,Serum,5%,Sigma Aldrich,F2442,FBS,ACL4 Media with 5% FBS,2,11/12/2023
+AR5,CELL301,BSA,Serum,2 mg/mL,Seracare Life Sciences AP-4510-80,,BSA (40 mg/mL),ACL4 Media with 5% FBS,2,11/12/2023
+AR5,CELL301,HEPES,Supplement,1%,Sigma Aldrich,HO887,HEPES (1 M),ACL4 Media with 5% FBS,2,11/12/2023
+AR5,CELL301,Sodium Pyruvate,Supplement,500 uM,Sigma Aldrich,S8636,Sodium Pyruvate (100 mM),ACL4 Media with 5% FBS,2,11/12/2023
+AR5,CELL301,Insulin,Supplement,20 µg/mL,Thermo Fisher,12585014,Insulin (5 mg/mL),ACL4 Media with 5% FBS,2,11/12/2023
+AR5,CELL301,Transferrin,Supplement,10 ug/mL,Sigma Aldrich,T5391,Transferrin (10 mg/mL),ACL4 Media with 5% FBS,2,11/12/2023
+AR5,CELL301,EGF,Supplement,10 ng/mL,Life Technologies,PHG0314,EGF (10 µg/mL),ACL4 Media with 5% FBS,2,11/12/2023
+AR5,CELL301,Ethanolamine,Supplement,10 uM,Sigma Aldrich,411000,Ethanolamine (10 mM),ACL4 Media with 5% FBS,2,11/12/2023
+AR5,CELL301,O-Phosphorylethanolamine Sigma Aldrich,Supplement,10 uM,P0503,,O-Phosphorylethanolamine (0.1 M) Sigma Aldrich,ACL4 Media with 5% FBS,2,11/12/2023
+AR5,CELL301,"3,3’,5-Triiodo-L-thyronine Sigma Aldrich",Supplement,0.1 nM,T6397,,"3,3’,5-Triiodo-L-thyronine (0.1 µM) Sigma Aldrich",ACL4 Media with 5% FBS,2,11/12/2023
+AR5,CELL301,Sodium Selenite,Supplement,25 nM,Sigma Aldrich,S5261,Sodium Selenite (30 µM),ACL4 Media with 5% FBS,2,11/12/2023
+AR5,CELL301,Hydrocortisone,Supplement,50 nM,Sigma Aldrich,H0888,Hydrocortisone (500 µg/mL),ACL4 Media with 5% FBS,2,11/12/2023
+AR5,CELL301,Penicillin/Streptomycin,Antibiotics,1%,Invitrogen,15140-163,Pen/Strep (100 x)*,ACL4 Media with 5% FBS,2,11/12/2023
+AR5,CELL301,Amphotericin B (Fungizone),Antibiotics,500 ng/mL,Invitrogen,15290018,Fungizone (250 ug/mL)*,ACL4 Media with 5% FBS,2,11/12/2023
+AR5,CELL301,Gentamicin,Antibiotics,20 µg/mL,Life Technologies,15750-060,Gentamicin (50 mg/mL)*,ACL4 Media with 5% FBS,2,11/12/2023
+BEGM,CELL302,Bronchial Basal Medium 500 mL,Basal Medium,94%,Lonza,CC-3171,Bronchial Basal Medium 500 mL,Bronchial Epithelial Growth Media,1,9/11/2020
+BEGM,CELL302,BEGM BulletKit (containing the proliferation,Serum,5%,Lonza,CC-3170/CC-,BEGM BulletKit (containing the proliferation,Bronchial Epithelial Growth Media,1,9/11/2020
+BEGM,CELL302,Penicillin/Streptomycin,Antibiotics,1%,Life Technologies,15140-163,Pen/Strep (100 X),Bronchial Epithelial Growth Media,1,9/11/2020
+BEGM,CELL302,Amphotericin B (Fungizone),Antibiotics,250ng/mL,Invitrogen,15290018,Fungizone (250 µg/mL),Bronchial Epithelial Growth Media,1,9/11/2020
+BEGM,CELL302,Gentamicin,Antibiotics,20 µg/mL,Life Technologies,15750-060,Gentamicin (50 mg/mL),Bronchial Epithelial Growth Media,1,9/11/2020
+DMEM-10,CELL303,DMEM,Basal Medium,89%,"Life Technologies, Inc. 11995-065",,DMEM,DMEM with 10% FBS,2,11/12/2023
+DMEM-10,CELL303,FBS,Serum,10%,Sigma-Aldrich Inc.,F2442-500ML,FBS,DMEM with 10% FBS,2,11/12/2023
+DMEM-10,CELL303,Penicillin/Streptomycin,Antibiotics,1%,Life Technologies,15140-163,Pen/Strep (100 X),DMEM with 10% FBS,2,11/12/2023
+DMEM-10,CELL303,Amphotericin B (Fungizone),Antibiotics,250 ng/mL,Invitrogen,15290018,Fungizone (250 µg/mL),DMEM with 10% FBS,2,11/12/2023
+DMEM-10,CELL303,Gentamicin,Antibiotics,20 ug/mL,Life Technologies,15750-060,Gentamicin (50 mg/mL),DMEM with 10% FBS,2,11/12/2023
+FM,CELL304,DMEM/F12 with NaPyr,Basal Medium,50% v/v,Life Technologies,11330-032,DMEM/F12 with NaPyr,,2,11/12/2023
+FM,CELL304,DMEM with NaPyr,Basal Medium,50% v/v,Life Technologies,11995-065,DMEM with NaPyr,,2,11/12/2023
+FM,CELL304,FBS,Serum,7.5%,Life Technologies,26140-079,FBS,,2,11/12/2023
+FM,CELL304,EGF,Supplement,10 ng/mL,Life Technologies,PHG0311L,EGF (10 µg/mL),,2,11/12/2023
+FM,CELL304,Insulin,Supplement,5 µg/mL,Thermo,12585014-5mL,Insulin (5 mg/mL),,2,11/12/2023
+FM,CELL304,Hydrocortisone,Supplement,0.4 µg/mL,Sigma,H0888-1G,Hydrocortisone (500 µg/mL),,2,11/12/2023
+FM,CELL304,Cholera Toxin,Supplement,8.6 ng/mL,Sigma,C-8052-2MG,Cholera Toxin (1 mg/mL),,2,11/12/2023
+FM,CELL304,Y-27632 (ROCK inhibitor),Supplement,10 µM,Enzo,ALX-270-333-M025,Y-27632 (5 mM),,2,11/12/2023
+FM,CELL304,Pen/Strep/Glut,Antibiotics,1%,Life Technologies,10378-016,Pen/Strep/Glut (100x)*,,2,11/12/2023
+FM,CELL304,Amphotericin B (Fungizone),Antibiotics,250 ng/mL,Invitrogen,15290018,Fungizone (250 µg/mL)*,,2,11/12/2023
+FM,CELL304,Gentamicin,Antibiotics,10 µg/mL,Life Technologies,15750-060,Gentamicin (50 mg/mL)*,,2,11/12/2023
+J2-FM,CELL305,DMEM w/o NaPyr,Basal Medium,90%,Life Technologies,10564029,DMEM w/o NaPyr,3T3-J2 Feeder Media,1,9/10/2020
+J2-FM,CELL305,BCS,Serum,9%,ATCC,30-1030,BCS*,3T3-J2 Feeder Media,1,9/10/2020
+J2-FM,CELL305,Penicillin/Streptomycin,Antibiotics,1%,Life Technologies,15140-163,Pen/Strep (100x),3T3-J2 Feeder Media,1,9/10/2020
+M87,CELL306,DMEM/F12/HEPES,Basal Medium,96%,Life Technologies,11330-057,DMEM/F12/HEPES,,2,11/12/2023
+M87,CELL306,FBS,Serum,2%,Sigma-Aldrich,F2422,FBS,,2,11/12/2023
+M87,CELL306,Insulin-Transferrin-Selenium,Supplement,1%,Life Technologies,41400-045,Insulin-Transferrin-Selenium (100X),,2,11/12/2023
+M87,CELL306,Isoprenaline hydrochloride,Supplement,5 µM,Sigma-Aldrich,I5627,(±) Isoprenaline hydrochloride (5 mM),,2,11/12/2023
+M87,CELL306,Hydrocortisone,Supplement,0.3 µg/mL,Sigma-Aldrich,H0888,Hydrocortisone (500 µg/mL),,2,11/12/2023
+M87,CELL306,Ethanolamine,Supplement,50 µM,Sigma-Aldrich,411000,Ethanolamine (100 mM),,2,11/12/2023
+M87,CELL306,O-phosphorylethanolamine,Supplement,50 µM,Sigma-Aldrich,P0503,O-phosphorylethanolamine (100 mM),,2,11/12/2023
+M87,CELL306,EGF,Supplement,5 ng/mL,Gibco,PHG0314,EGF (10 ug/mL),,2,11/12/2023
+M87,CELL306,"3,3’,5-Triiodo-L-thyronine",Supplement,5 nM,Sigma-Aldrich,T6397,"3,3’,5-Triiodo-L-thyronine (10 µM)",,2,11/12/2023
+M87,CELL306,β-estradiol,Supplement,0.5 nM,Sigma-Aldrich,E2758-1G,β-estradiol (20 µM),,2,11/12/2023
+M87,CELL306,Cholera Toxin,Supplement,0.5 ng/mL,Sigma-Aldrich,C-8052-2MG,Cholera Toxin (10 µg/mL),,2,11/12/2023
+M87,CELL306,Pen/Strep/Glut,Antibiotics,1%,Invitrogen,10378-016,Pen/Strep/Glut (100X)*,,2,11/12/2023
+M87,CELL306,Amphotericin B (Fungizone),Antibiotics,250 ng/mL,Invitrogen,15290018,Fungizone (250 µg/mL)*,,2,11/12/2023
+M87,CELL306,Gentamicin,Antibiotics,20 µg/mL,Life Technologies,15750-060,Gentamicin (50 mg/mL)*,,2,11/12/2023
+NSA,CELL307,Neurocult NS-A Basal Medium,Basal Medium,89%,Stemcell Technologies 05751,,Neurocult NS-A Basal Medium,Neurosphere Media,2,11/12/2023
+NSA,CELL307,Neurocult NS-A Proliferation Supplement Stemcell Technologies 05751,Supplement,10%,,,Neurocult NS-A Proliferation Supplement Stemcell Technologies 05751,Neurosphere Media,2,11/12/2023
+NSA,CELL307,EGF,Supplement,20 ng/mL,Life Technologies,PHG0314,EGF (10 ug/mL),Neurosphere Media,2,11/12/2023
+NSA,CELL307,Heparin,Supplement,2 ug/mL,Stemcell Technologies 0780,,Heparin (2 mg/mL),Neurosphere Media,2,11/12/2023
+NSA,CELL307,bFGF,Supplement,20 ng/mL,Miltenyi Biotec,130-093-564,bFGF (40 ug/mL),Neurosphere Media,2,11/12/2023
+NSA,CELL307,Penicillin/Streptomycin,Antibiotics,1%,Invitrogen,15140-163,Pen/Strep (100x)*,Neurosphere Media,2,11/12/2023
+NSA,CELL307,Amphotericin B (Fungizone),Antibiotics,500 ng/mL,Invitrogen,15290018,Fungizone (250 ug/mL)*,Neurosphere Media,2,11/12/2023
+NSA,CELL307,Gentamicin,Antibiotics,20 ug/mL,Life Technologies,15750-060,Gentamicin (50 mg/mL)*,Neurosphere Media,2,11/12/2023
+OGM,CELL308,Osteoblast Growth Medium PromoCell,Basal Medium + Supplements,99%,C-27001,,Osteoblast Growth Medium PromoCell,Osteoblast Growth Medium,2,11/12/2023
+OGM,CELL308,Penicillin/Streptomycin,Antibiotics,1%,Invitrogen,15140-163,Pen/Strep (100 X),Osteoblast Growth Medium,2,11/12/2023
+OGM,CELL308,Amphotericin B (Fungizone),Antibiotics,500 ng/mL,Invitrogen,15290018,Fungizone (250 ug/mL),Osteoblast Growth Medium,2,11/12/2023
+OGM,CELL308,Gentamicin,Antibiotics,20 ug/mL,Life Technologies 15750-060,,Gentamicin (50 mg/mL),Osteoblast Growth Medium,2,11/12/2023
+OPAC,CELL309,Wnt3A CM,Basal Medium,50%,In-House,–,Wnt3A CM,Pancreas Organoid Media,1,9/10/2020
+OPAC,CELL309,Basal Media,Basal Medium,39%,In-House,–,Basal Media,Pancreas Organoid Media,1,9/10/2020
+OPAC,CELL309,R-spondin 1 CM,Basal Medium,10%,In-House,–,RspondinI CM,Pancreas Organoid Media,1,9/10/2020
+OPAC,CELL309,B-27,Supplement,1%,Life Technologies,175040444,B-27 (50X),Pancreas Organoid Media,1,9/10/2020
+OPAC,CELL309,Nicotinamide,Supplement,10 mM,Sigma Aldrich,N0636-100G,Nicotinamide (1 M),Pancreas Organoid Media,1,9/10/2020
+OPAC,CELL309,EGF,Supplement,50 ng/mL,Life Technologies,PHG0314,EGF (10 µg/mL),Pancreas Organoid Media,1,9/10/2020
+OPAC,CELL309,N-Acetyl-L-cysteine,Supplement,1.25 mM,Sigma Aldrich,A9165-5G,N-Acetyl-L-cysteine (500 mM),Pancreas Organoid Media,1,9/10/2020
+OPAC,CELL309,Gastrin I,Supplement,10 nM,Tocris,3006,Gastrin I (10 µM),Pancreas Organoid Media,1,9/10/2020
+OPAC,CELL309,A83-01,Supplement,500 nM,Tocris,2939,A 83-01 (500 µM),Pancreas Organoid Media,1,9/10/2020
+OPAC,CELL309,Noggin,Supplement,100 ng/mL,PeproTech,350-48,Noggin (hR) (200 µg/µL),Pancreas Organoid Media,1,9/10/2020
+OPAC,CELL309,FGF-10,Supplement,100 ng/mL,PeproTech,100-26,FGF-10 (200 µg/mL),Pancreas Organoid Media,1,9/10/2020
+RETM,CELL310,Hams F-12 nutrient mix,Basal Medium,50% v/v,Thermo Fisher​,11765054,Hams F-12 nutrient mix,,3,2/9/2024
+RETM,CELL310,"Medium 199, Earle's Salts",Basal Medium,50% v/v,Thermo Fisher​,11150059,"Medium 199, Earle's Salts",,3,2/9/2024
+RETM,CELL310,Pen/Strep/Glut,Antibiotics,1X,Invitrogen,10378-016,Pen/Strep/Glut (100X),,3,2/9/2024
+RETM,CELL310,Amphotericin B (Fungizone),Antibiotics,0.5 ug/mL,Invitrogen,15290018,Fungizone (250 µg/mL),,3,2/9/2024
+RETM,CELL310,Gentamicin,Antibiotics,10 ug/mL,Life Technologies,15750-060,Gentamicin (50 mg/mL),,3,2/9/2024
+RETM,CELL310,Bovine serum albumin Thermo Fisher,Serum,3.3 ug/mL,23209,,Bovine serum albumin (BSA) (2 mg/mL) Thermo Fisher,,3,2/9/2024
+RETM,CELL310,FBS,Serum,5%,Sigma-Aldrich,F4135,FBS,,3,2/9/2024
+RPMI-10,CELL311,RPMI-1640,Basal Medium,89%,"Life Technologies, Inc.",22400-105,RPMI-1640,RPMI with 10% FBS,1,9/11/2020
+RPMI-10,CELL311,FBS,Serum,10%,Sigma-Aldrich Inc.,F2442-500ML,FBS,RPMI with 10% FBS,1,9/11/2020
+RPMI-10,CELL311,Penicillin/Streptomycin,Antibiotics,1%,Life Technologies,15140-163,Pen/Strep (100 X)*,RPMI with 10% FBS,1,9/11/2020
+RPMI-10,CELL311,Amphotericin B (Fungizone),Antibiotics,250 ng/mL,Invitrogen,15290018,Fungizone (250 µg/mL)*,RPMI with 10% FBS,1,9/11/2020
+RPMI-10,CELL311,Gentamicin,Antibiotics,20 µg/mL,Life Technologies,15750-060,Gentamicin (50 mg/mL)*,RPMI with 10% FBS,1,9/11/2020
+SMGM,CELL312,SmGM BulletKit (SmBM Basal Medium Lonza,Basal Medium + Supplements,95%,CC-3182,,SmGM BulletKit (SmBM Basal Medium Lonza,Smooth Muscle Growth Medium,2,11/12/2023
+SMGM,CELL312,Penicillin/Streptomycin,Antibiotics,1%,Life Technologies 15140-163,,Pen/Strep (100 X),Smooth Muscle Growth Medium,2,11/12/2023
+SMGM,CELL312,Amphotericin B (Fungizone),Antibiotics,500 ng/mL,Invitrogen,15290018,Fungizone (250 ug/mL),Smooth Muscle Growth Medium,2,11/12/2023
+SMGM,CELL312,Gentamicin,Antibiotics,10 ug/mL,Life Technologies 15750-060,,Gentamicin (50 mg/mL),Smooth Muscle Growth Medium,2,11/12/2023
+WIT-T,CELL314,WiT Basal Medium,Basal Medium,94%,Cellaria Biosciences,CM0101,WiT Basal Medium,WIT-T Cell Culture Media,1,9/14/2020
+WIT-T,CELL314,WiT-T Supplement,Supplement,5%,Cellaria Biosciences,CM0101,WiT-T Supplement,WIT-T Cell Culture Media,1,9/14/2020
+WIT-T,CELL314,Penicillin/Streptomycin,Antibiotics,1%,Life Technologies,15140-163,Pen/Strep (100 X)*,WIT-T Cell Culture Media,1,9/14/2020
+WIT-T,CELL314,Amphotericin B (Fungizone),Antibiotics,250ng/mL,Invitrogen,15290018,Fungizone (250 µg/mL)*,WIT-T Cell Culture Media,1,9/14/2020
+WIT-T,CELL314,Gentamicin,Antibiotics,20 µg/mL,Life Technologies,15750-060,Gentamicin (50 mg/mL)*,WIT-T Cell Culture Media,1,9/14/2020
+XVIVO,CELL315,X-VIVO 15,Basal Medium,99%,Lonza,04-418Q,X-VIVO 15,,2,11/12/2023
+XVIVO,CELL315,Transferrin,Supplement,10 µg/mL,Sigma Aldrich,T5391,Transferrin,,2,11/12/2023
+XVIVO,CELL315,Pen/Strep/Glut,Antibiotics,1%,Life Technologies,10378-016,Pen/Strep/Glut (100x),,2,11/12/2023
+XVIVO,CELL315,Amphotericin B (Fungizone),Antibiotics,250 ng/mL,Invitrogen,15290018,Fungizone (250 µg/mL),,2,11/12/2023
+XVIVO,CELL315,Gentamicin,Antibiotics,20 µg/mL,Life Technologies,15750-060,Gentamicin (50 mg/mL),,2,11/12/2023
+EGM2,CELL316,Endothelial Basal Medium 2 +,Basal Medium,99%,PromoCell,C-22011,Endothelial Basal Medium 2 (500mL) +,Endothelial Growth Media 2,1,9/14/2020
+EGM2,CELL316,Pen Strep,Antibiotics,1%,Invitrogen,15140-163,Pen Strep (100 X)*,Endothelial Growth Media 2,1,9/14/2020
+EGM2,CELL316,Amphotericin B (Fungizone),Antibiotics,250ng/mL,Invitrogen,15290018,Fungizone (250 µg/mL)*,Endothelial Growth Media 2,1,9/14/2020
+EGM2,CELL316,Gentamicin,Antibiotics,20 µg/mL,Life Technologies,15750-060,Gentamicin (50 mg/mL)*,Endothelial Growth Media 2,1,9/14/2020
+CM,CELL317,Propagenix CM,Basal Medium,99%,Propagenix,256-100,Propagenix CM,Propagenix Conditioned Media,1,9/15/2020
+CM,CELL317,Cholera Toxin,Supplement,8.9ng/mL,Sigma,C-8052,Cholera Toxin (1mg/mL),Propagenix Conditioned Media,1,9/15/2020
+CM,CELL317,Penicillin/Streptomycin,Antibiotics,1%,Life Technologies,15140-163,Pen/Strep (100 X)*,Propagenix Conditioned Media,1,9/15/2020
+CM,CELL317,Amphotericin B (Fungizone),Antibiotics,250ng/mL,Invitrogen,15290018,Fungizone (250 µg/mL)*,Propagenix Conditioned Media,1,9/15/2020
+CM,CELL317,Gentamicin,Antibiotics,20 µg/mL,Life Technologies,15750-060,Gentamicin (50 mg/mL)*,Propagenix Conditioned Media,1,9/15/2020
+LTIM,CELL318a,Basal Media,Basal Medium,95%,In-House,–,Basal Media,Liver Tumoroid Isolation Media,1,9/14/2020
+LTIM,CELL318a,B-27,Supplement,2%,Life Technologies,175040444,B-27 (50X),Liver Tumoroid Isolation Media,1,9/14/2020
+LTIM,CELL318a,N-2,Supplement,1%,Gibco,17502048,N-2 (100X),Liver Tumoroid Isolation Media,1,9/14/2020
+LTIM,CELL318a,Nicotinamide,Supplement,10 mM,Sigma Aldrich,N0636-100G,Nicotinamide (1 M),Liver Tumoroid Isolation Media,1,9/14/2020
+LTIM,CELL318a,EGF,Supplement,50 ng/mL,Life Technologies,PHG0314,EGF (10 µg/mL),Liver Tumoroid Isolation Media,1,9/14/2020
+LTIM,CELL318a,N-Acetyl-L-cysteine,Supplement,1.25 mM,Sigma Aldrich,A9165-5G,N-Acetyl-L-cysteine (500 mM),Liver Tumoroid Isolation Media,1,9/14/2020
+LTIM,CELL318a,Gastrin I,Supplement,10 nM,Tocris,3006,Gastrin I (10 µM),Liver Tumoroid Isolation Media,1,9/14/2020
+LTIM,CELL318a,A83-01,Supplement,5 uM,Tocris,2939,A 83-01 (500 µM),Liver Tumoroid Isolation Media,1,9/14/2020
+LTIM,CELL318a,FGF-10,Supplement,100 ng/mL,PeproTech,100-26,FGF-10 (200 µg/mL),Liver Tumoroid Isolation Media,1,9/14/2020
+LTIM,CELL318a,HGF,Supplement,25 ng/mL,Sigma Aldritch,H1404-5UG,HGF (Recombinant human) (5 μg/mL),Liver Tumoroid Isolation Media,1,9/14/2020
+LTIM,CELL318a,Forskolin,Supplement,10 μM,Selleck Chemicals,S2449,Forskolin (10 mM),Liver Tumoroid Isolation Media,1,9/14/2020
+LTIM,CELL318a,Y-27632 (ROCK inhibitor),Supplement,10 μM,Enzo/In house,ALX-270-,Y-27632 (5mM),Liver Tumoroid Isolation Media,1,9/14/2020
+LTIM,CELL318a,Dexamethasone,Supplement,3 nM,Sigma-Aldrich,D4902-25MG,Dexamethasone (10 mM),Liver Tumoroid Isolation Media,1,9/14/2020
+REGM,CELL319,REBM,Basal Medium,94%,Lonza,CC-3181,REBM,Renal Epithelia Growth Media,1,2/8/2021
+REGM,CELL319,REGM SingleQuots,Serum,1.2%,Lonza,CC-3182,REGM SingleQuots,Renal Epithelia Growth Media,1,2/8/2021
+REGM,CELL319,Penicillin/Streptomycin,Antibiotics,1%,Life Technologies,15140-163,Pen/Strep (100 X),Renal Epithelia Growth Media,1,2/8/2021
+REGM,CELL319,Amphotericin B (Fungizone),Antibiotics,250 ng/mL,Invitrogen,15290018,Fungizone (250 µg/mL),Renal Epithelia Growth Media,1,2/8/2021
+MBM,CELL320,ADMEM/F12,Basal Medium,95%,Life Technologies,12634028,ADMEM/F12,Minimum Basal Media,1,5/18/2021
+MBM,CELL320,B-27,Supplement,1%,Life Technologies,175040444,B-27 (50X),Minimum Basal Media,1,5/18/2021
+MBM,CELL320,N-2,Supplement,1%,ThermoFisher Scientific,17502048,N-2 (100X),Minimum Basal Media,1,5/18/2021
+MBM,CELL320,Penicillin/Streptomycin,Antibiotics,1%,Invitrogen,15140-163,Pen/Strep (100x)*,Minimum Basal Media,1,5/18/2021
+MBM,CELL320,Amphotericin B (Fungizone),Antibiotics,250 ng/mL,Invitrogen,15290018,Fungizone (250 µg/mL)*,Minimum Basal Media,1,5/18/2021
+MBM,CELL320,EGF,Supplement,50 ng/mL,Life Technologies,PHG0314,EGF (10 µg/mL),Minimum Basal Media,1,5/18/2021
+MBM,CELL320,Y-27632 (ROCK inhibitor),Supplement,10 µM,Tocris,1254,Y-27632 (5 mM),Minimum Basal Media,1,5/18/2021
+MBM,CELL320,bFGF,Supplement,20 ng/mL,Peprotech,100-19,bFGF (10 µg/mL),Minimum Basal Media,1,5/18/2021
+MBM,CELL320,Gentamicin,Antibiotics,20 µg/mL,Life Technologies,15750-060,Gentamicin (50 mg/mL)*,Minimum Basal Media,1,5/18/2021
+M26+,CELL321,ADMEM/F12,Basal Medium,98%,Life Technologies,12634028,ADMEM/F12,Organoid Basic Medium,1,5/18/2021
+M26+,CELL321,HEPES Buffer,Supplement,10 mM,Sigma Aldrich,HO887,HEPES Buffer (1M),Organoid Basic Medium,1,5/18/2021
+M26+,CELL321,Glutamax,Supplement,1%,Life Technologies,35050-079,Glutamax (100 X),Organoid Basic Medium,1,5/18/2021
+M26+,CELL321,Penicillin/Streptomycin,Antibiotics,1%,Life Technologies,10378016,Pen/Strep (100 X)*,Organoid Basic Medium,1,5/18/2021
+M26+,CELL321,Amphotericin B (Fungizone),Antibiotics,500 ng/mL,Invitrogen,15290018,Fungizone (250 µg/mL)*,Organoid Basic Medium,1,5/18/2021
+M26+,CELL321,Gentamicin,Antibiotics,20 µg/mL,Life Technologies,15750-060,Gentamicin (50 mg/mL)*,Organoid Basic Medium,1,5/18/2021
+M26+,CELL321,Basic Media,Basal Medium,94.5%,In-House,–,Basic Media,Organoid Basic Medium,1,5/18/2021
+M26+,CELL321,B-27,Supplement,1%,Life Technologies,175040444,B-27 (50X),Organoid Basic Medium,1,5/18/2021
+M26+,CELL321,EGF,Supplement,50 ng/mL,Life Technologies,PHG0314,EGF (10 µg/mL),Organoid Basic Medium,1,5/18/2021
+M26+,CELL321,Nicotinamide,Supplement,5 mM,Sigma Aldrich,N0636-100G,Nicotinamide (1 M),Organoid Basic Medium,1,5/18/2021
+M26+,CELL321,FGF-10,Supplement,100 ng/mL,PeproTech,100-26,FGF-10 (25 µg/mL),Organoid Basic Medium,1,5/18/2021
+M26+,CELL321,FGF-4,Supplement,100 ng/mL,PeproTech,100-31,FGF-4 (25 µg/mL),Organoid Basic Medium,1,5/18/2021
+M26+,CELL321,FGF-7,Supplement,25 ng/mL,PeproTech,100-19,FGF-7 (10 ug/mL),Organoid Basic Medium,1,5/18/2021
+M26+,CELL321,N-Acetyl-L-cysteine,Supplement,1.25 mM,Sigma Aldrich,A9165-5G,N-Acetyl-L-cysteine (500 mM),Organoid Basic Medium,1,5/18/2021
+M26+,CELL321,Y-27632 (ROCK inhibitor),Supplement,10 µM,Tocris,1254,Y-27632 (5 mM),Organoid Basic Medium,1,5/18/2021
+M26+,CELL321,A83-01,Supplement,500 nM,Tocris,2939,A 83-01 (500 µM),Organoid Basic Medium,1,5/18/2021
+M26+,CELL321,Noggin,Supplement,100 ng/mL,PeproTech,350-48,Noggin (hR) (200 µg/mL),Organoid Basic Medium,1,5/18/2021
+M26+,CELL321,SB202190,Supplement,10 µM,Stem Cell Technologies,72632,SB202190 (90 mM),Organoid Basic Medium,1,5/18/2021
+M26+,CELL321,Smoothened agonist SAG,Supplement,100 nM,Millipore-Sigma,566660,Smoothened agonist SAG (1 mM),Organoid Basic Medium,1,5/18/2021
+M26+,CELL321,CHIR 99021,Supplement,250 nM,Tocris,4423,CHIR 99021 (5 mM),Organoid Basic Medium,1,5/18/2021
+E8,CELL322,E8 Basal Medium Gibco,Basal Medium,97%,A1517001,,E8 Basal Medium (component 1 of 2 in kit A1517001) Gibco,,2,11/12/2023
+E8,CELL322,E8 Supplement,Supplement,2%,Gibco,A1517001,E8 Supplement (component 2 of 2 in kit A1517001),,2,11/12/2023
+E8,CELL322,Penicillin/Streptomycin,Antibiotics,1%,Life Technologies 15140-163,,Pen/Strep (100 X),,2,11/12/2023
+E8,CELL322,Amphotericin B (Fungizone),Antibiotics,250 ng/mL,Invitrogen,15290018,Fungizone (250 µg/mL),,2,11/12/2023
+E8,CELL322,Gentamicin,Antibiotics,20 µg/mL,Life Technologies 15750-060,,Gentamicin (50 mg/mL),,2,11/12/2023
+MSCGM,CELL323,MSCBM,Basal Medium,94%,Lonza,PT-3238,MSCBM,Mesenchymal Stem Cell Growth Media,1,10/7/2021
+MSCGM,CELL323,MSCGS,Serum,5%,Lonza,PT-4106E,MSCGS,Mesenchymal Stem Cell Growth Media,1,10/7/2021
+MSCGM,CELL323,L-Glutamine,Amino Acid,,Lonza,PT-4107E,L-Glutamine,Mesenchymal Stem Cell Growth Media,1,10/7/2021
+MSCGM,CELL323,Penicillin/Streptomycin,Antibiotics,1%,Life Technologies,15140-163,Pen/Strep (100 X),Mesenchymal Stem Cell Growth Media,1,10/7/2021
+NPM,CELL324,"DMEM/F-12, HEPES",Basal Medium,48.25%,Life Technologies,11330057,"DMEM/F-12, HEPES",Neural Proliferation Media,1,3/22/2021
+NPM,CELL324,Neurobasal™ Medium,Basal Medium,48.25%,Life Technologies,21103049,Neurobasal™ Medium,Neural Proliferation Media,1,3/22/2021
+NPM,CELL324,B-27™ Plus Supplement,Supplement,1%,Life Technologies,A3582801,B-27™ Plus Supplement (50X),Neural Proliferation Media,1,3/22/2021
+NPM,CELL324,GlutaMAX™ Supplement,Supplement,0.5%,Life Technologies,35050079,GlutaMAX™ Supplement,Neural Proliferation Media,1,3/22/2021
+NPM,CELL324,MEM Non-Essential Amino Acids,Supplement,0.5%,Life Technologies,11140076,MEM Non-Essential Amino Acids,Neural Proliferation Media,1,3/22/2021
+NPM,CELL324,Penicillin/Streptomycin,Antibiotics,1%,Invitrogen,10378-016,Pen/Strep (100x)*,Neural Proliferation Media,1,3/22/2021
+NPM,CELL324,N-2 MAX Media Supplement,Supplement,1%,R&D Systems,AR009,N-2 MAX Media Supplement (100X),Neural Proliferation Media,1,3/22/2021
+NPM,CELL324,Amphotericin B (Fungizone),Antibiotics,500 ng/mL,Invitrogen,15290018,Fungizone (250 ug/mL)*,Neural Proliferation Media,1,3/22/2021
+NPM,CELL324,Insulin human,Supplement,2.5 ug/mL,Sigma-Aldrich,I2643,Insulin human,Neural Proliferation Media,1,3/22/2021
+NPM,CELL324,Human FGF-2,Supplement,20 ng/mL,Miltenyi Biotec,130-093-5,Human FGF-2,Neural Proliferation Media,1,3/22/2021
+NPM,CELL324,Gentamicin,Antibiotics,20 µg/mL,Life Technologies,15750-060,Gentamicin (50 mg/mL)*,Neural Proliferation Media,1,3/22/2021
+NPM,CELL324,2-Mercaptoethanol,Supplement,50 uM,Sigma-Aldrich,M3148,2-Mercaptoethanol,Neural Proliferation Media,1,3/22/2021

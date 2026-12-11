@@ -1,0 +1,45 @@
+catalog_diagnosis,screening_cancer_type
+Pancreatic Adenocarcinoma,Pancreatic Carcinoma
+Gastric Adenocarcinoma,Gastric Carcinoma
+Esophageal Adenocarcinoma,Esophageal Carcinoma
+Glioma,Glioma
+Melanoma,Melanoma
+Mucosal Melanoma,Melanoma
+Uveal Melanoma,Melanoma
+Rhabdomyosarcoma,Rhabdomyosarcoma
+Lung Carcinoma,Non-Small Cell Lung Carcinoma
+Renal Cell Carcinoma,Kidney Carcinoma
+Wilms Tumor,Other Solid Cancers
+Neuroblastoma,Neuroblastoma
+Leiomyosarcoma,Other Sarcomas
+Ewing Sarcoma,Ewing's Sarcoma
+Spindle Cell Sarcoma,Other Sarcomas
+Neuroendocrine Tumor,Small Cell Lung Carcinoma
+Liposarcoma,Other Sarcomas
+Colorectal Adenocarcinoma,Colorectal Carcinoma
+Ovarian Carcinoma,Ovarian Carcinoma
+Ovarian Carcinosarcoma,Ovarian Carcinoma
+Breast Carcinoma,Breast Carcinoma
+Thyroid Carcinoma,Thyroid Gland Carcinoma
+Osteosarcoma,Osteosarcoma
+B-cell Acute Lymphoblastic Leukemia (B-ALL),B-Lymphoblastic Leukemia
+Head and Neck Squamous Cell Carcinoma,Head and Neck Carcinoma
+Meningioma,Other Solid Cancers
+Undifferentiated Pleomorphic Sarcoma,Other Sarcomas
+Retinoblastoma,Other Solid Cancers
+Non-Hodgkin Lymphoma,B-Cell Non-Hodgkin's Lymphoma
+Pheochromocytoma/Paraganglioma,Other Solid Cancers
+Medulloblastoma,Other Solid Cancers
+Uterine Carcinoma,Endometrial Carcinoma
+Dermatofibrosarcoma Protuberans,Other Sarcomas
+BCOR-CCNB3 Sarcoma,Other Sarcomas
+Chordoma,Other Sarcomas
+Clear Cell Sarcoma,Other Sarcomas
+Hepatocellular Carcinoma,Hepatocellular Carcinoma
+Mixed Germ Cell Tumor,Other Solid Cancers
+Desmoid Tumor,Other Sarcomas
+Prolymphocytic Leukemia,Other Blood Cancers
+Translocation Driven Sarcoma,Other Sarcomas
+Undifferentiated Sarcoma,Other Sarcomas
+Epithelioid Sarcoma,Other Sarcomas
+Lipoma,Other Sarcomas

@@ -6,6 +6,8 @@ data/private/*
 data/public/catalog/*
 !data/public/catalog/README.md
 data/public/depmap/*
+data/public/gdsc/
+data/public/cmp/
 !data/public/depmap/README.md
 
 # Generated per-model tables
